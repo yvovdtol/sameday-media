@@ -1,2 +1,10 @@
+# Tijdelijke mediahost voor @sameday_app. Niet indexeren.
+# Meta haalt goedgekeurde beelden op via de Instagram API; die ophalers mogen /media/ lezen.
+User-agent: facebookexternalhit
+Allow: /media/
+
+User-agent: meta-externalagent
+Allow: /media/
+
 User-agent: *
 Disallow: /
